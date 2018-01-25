@@ -4,7 +4,7 @@
 
 | Team | Project | Brief Summary |  Team Email |
 | :--: | ------- | ------------- | ----------- |
-| Team 0 | [Keras](www.keras.io) | Keras is an open source deep learning toolkit | throwaway@gmail.com |
+| Team 7 | [Keras](www.keras.io) | Keras is an open source deep learning toolkit | csc485a-lucky-sevens@googlegroups.com |
 | Team 1 | [Tensorboard](https://github.com/tensorflow/tensorboard) | TensorBoard is a suite of web applications for inspecting and understanding your TensorFlow runs and graphs. |  |
 | Team 2 |  |  |  |
 | Team 3 | [Homebrew](https://github.com/Homebrew/brew) | The missing package manager for macOS | seng480a.team3@gmail.com |
