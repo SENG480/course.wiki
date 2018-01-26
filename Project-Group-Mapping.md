@@ -11,7 +11,7 @@
 | Team 5 | [Toyplot](https://github.com/sandialabs/toyplot) | Toyplot is an open source plotting toolkit for Python | seng480team5@gmail.com |
 | Team 6 | [SwaggerUI](https://swagger.io/swagger-ui/) | Swagger UI allows anyone — be it your development team or your end consumers — to visualize and interact with the API’s resources without having any of the implementation logic in place. | team6@gmail.com |
 | Team 7 | [Keras](www.keras.io) | Keras is an open source deep learning toolkit | csc485a-lucky-sevens@googlegroups.com |
-| Team 8 | [Strapi](www.strapi.io) | Strapi is an advanced open-source Content Management Framework (CMF) to build powerful API with no effort. | seng480ateam8@gmail.com |
+| Team 8 | [Strapi](https://github.com/strapi/strapi) | Strapi is an advanced open-source Content Management Framework (CMF) to build powerful API with no effort. | seng480ateam8@gmail.com |
 
 <br></br>
 
