@@ -5,7 +5,7 @@
 | Team | Project | Brief Summary |  Team Email |
 | :--: | ------- | ------------- | ----------- |
 | Team 7 | [Keras](www.keras.io) | Keras is an open source deep learning toolkit | csc485a-lucky-sevens@googlegroups.com |
-| Team 1 | [Tensorboard](https://github.com/tensorflow/tensorboard) | TensorBoard is a suite of web applications for inspecting and understanding your TensorFlow runs and graphs. |  |
+| Team 1 | [Tensorboard](https://github.com/tensorflow/tensorboard) | TensorBoard is a suite of web applications for inspecting and understanding your TensorFlow runs and graphs. | seng480team1@gmail.com |
 | Team 2 |  |  |  |
 | Team 3 | [Homebrew](https://github.com/Homebrew/brew) | The missing package manager for macOS | seng480a.team3@gmail.com |
 | Team 4 | [RocketChat](https://rocket.chat/)  | Rocket.Chat is the leading free open source team chat Slack alternative | seng480team4@gmail.com |
