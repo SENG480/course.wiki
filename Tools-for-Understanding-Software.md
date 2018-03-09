@@ -1,8 +1,14 @@
 These tools are a combination of free-for-students/OSS commercial tools, and random utilities.
 
+# Documentation Generation
+* [Doxygen](http://www.stack.nl/~dimitri/doxygen/manual/features.html)
+* Sphinx
+* JavaDoc
+* PyDoc
+
 # Static structure analysis
-* Understand
-* A good IDE like IntelliJ, Visual Studio. I like IntelliJ's dependency visualization 
+* [Understand](https://scitools.com)
+* A good IDE like IntelliJ, Visual Studio. I like IntelliJ's dependency visualization. 
 * 
 
 # Dynamic structure analysis
@@ -10,6 +16,7 @@ These tools are a combination of free-for-students/OSS commercial tools, and ran
 * Memory analysis using valgrind
 * The project's own test cases + IDE breakpoints
 * Soot (Java)
+* [DTrace](http://www.brendangregg.com/dtrace.html) 
 
 # Security scanning
 
