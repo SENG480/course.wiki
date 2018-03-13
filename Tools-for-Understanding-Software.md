@@ -17,9 +17,12 @@ These tools are a combination of free-for-students/OSS commercial tools, and ran
 * The project's own test cases + IDE breakpoints
 * Soot (Java)
 * [DTrace](http://www.brendangregg.com/dtrace.html) 
+* [Palladio Arch Sim](http://www.palladio-simulator.com/tools/download/) (create arch model for performance analysis)
+* Profilers like [Java Flight Recorder](https://docs.oracle.com/javacomponents/jmc-5-4/jfr-runtime-guide/run.htm#JFRUH164)
 
 # Security scanning
-
+* Coverity
+* 
 # Technical debt and rule violations
 * SonarQube
 * CodeScene/Code-Maat
