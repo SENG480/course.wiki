@@ -11,6 +11,7 @@ These tools are a combination of free-for-students/OSS commercial tools, and ran
 * JSDoc
 * ReadtheDocs
 * GitBook
+* [Slate](https://github.com/lord/slate)
 
 # Static structure analysis
 * [Understand](https://scitools.com)
