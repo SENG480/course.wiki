@@ -8,6 +8,9 @@ These tools are a combination of free-for-students/OSS commercial tools, and ran
 * Sphinx
 * JavaDoc
 * PyDoc
+* JSDoc
+* ReadtheDocs
+* GitBook
 
 # Static structure analysis
 * [Understand](https://scitools.com)
