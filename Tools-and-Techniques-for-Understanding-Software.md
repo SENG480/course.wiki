@@ -1,3 +1,6 @@
+# Techniques and Best Practices
+* https://www.thoughtworks.com/insights/blog/lessons-inheriting-another-team-s-codebase
+
 These tools are a combination of free-for-students/OSS commercial tools, and random utilities.
 
 # Documentation Generation
@@ -23,11 +26,13 @@ These tools are a combination of free-for-students/OSS commercial tools, and ran
 # Security scanning
 * Coverity
 * 
+
 # Technical debt and rule violations
 * SonarQube
 * CodeScene/Code-Maat
 * CQSE
 * BetterCodeHub
 
+# Academic Papers
 
 # Other such lists
