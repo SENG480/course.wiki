@@ -1,7 +1,7 @@
+These tools are a combination of free-for-students/OSS commercial tools, and random utilities.
+
 # Techniques and Best Practices
 * https://www.thoughtworks.com/insights/blog/lessons-inheriting-another-team-s-codebase
-
-These tools are a combination of free-for-students/OSS commercial tools, and random utilities.
 
 # Documentation Generation
 * [Doxygen](http://www.stack.nl/~dimitri/doxygen/manual/features.html)
@@ -36,6 +36,7 @@ These tools are a combination of free-for-students/OSS commercial tools, and ran
 * CodeScene/Code-Maat
 * CQSE
 * BetterCodeHub
+* [CodeMR](https://www.codemr.co.uk/)
 
 # Academic Papers
 
