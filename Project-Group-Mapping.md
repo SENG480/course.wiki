@@ -8,7 +8,7 @@
 | Git R Dun | [JSettlers](https://github.com/jdmonin/JSettlers2) | JSettlers is a Java based version of the popular board game. | colinwerner at uvic dot ca |
 | Slammin' League | [Terraform](https://github.com/hashicorp/terraform) | Terraform is a service that allows you to run templated scripts to provision infrastructure products and services (Google Cloud, AWS, Cloudant etc). | trevor@trevorrae.ca
 | Team 13 |[Ray](https://github.com/ray-project/ray) | Ray is a flexible, high-performance distributed execution framework. | s6770946654@gmail.com |
-
+| Team 10 |[Mailpile](https://github.com/mailpile/Mailpile) | Mailpile is a modern, fast web-mail client with user-friendly encryption and privacy features.  | dkumar@uvic.ca |
 
 <br>
 
