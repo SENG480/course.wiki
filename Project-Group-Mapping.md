@@ -5,6 +5,7 @@
 | Team | Project | Brief Summary |  Team Email |
 | :--: | ------- | ------------- | ----------- |
 | Sample Team 1 | [Tensorboard](https://github.com/tensorflow/tensorboard) | TensorBoard is a suite of web applications for inspecting and understanding your TensorFlow runs and graphs. | seng480team1@gmail.com |
+| Git R Dun | [JSettlers] (https://github.com/jdmonin/JSettlers2) | JSettlers is a Java based version of the popular board game. | colinwerner at uvic dot ca |
 
 
 <br></br>
