@@ -6,6 +6,7 @@
 | :--: | ------- | ------------- | ----------- |
 | Sample Team 1 | [Tensorboard](https://github.com/tensorflow/tensorboard) | TensorBoard is a suite of web applications for inspecting and understanding your TensorFlow runs and graphs. | seng480team1@gmail.com |
 | Git R Dun | [JSettlers] (https://github.com/jdmonin/JSettlers2) | JSettlers is a Java based version of the popular board game. | colinwerner at uvic dot ca |
+| Slammin' League | [Terraform](https://github.com/hashicorp/terraform) | Terraform is a service that allows you to run templated scripts to provision infrastructure products and services (Google Cloud, AWS, Cloudant etc). | trevor@trevorrae.ca
 
 
 <br></br>
