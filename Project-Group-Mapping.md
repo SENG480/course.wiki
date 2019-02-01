@@ -4,11 +4,11 @@
 
 | Team | Project | Brief Summary |  Team Email |
 | :--: | ------- | ------------- | ----------- |
-| Sample Team 1 | [Tensorboard](https://github.com/tensorflow/tensorboard) | TensorBoard is a suite of web applications for inspecting and understanding your TensorFlow runs and graphs. | seng480team1@gmail.com |
-| Git R Dun | [JSettlers] (https://github.com/jdmonin/JSettlers2) | JSettlers is a Java based version of the popular board game. | colinwerner at uvic dot ca |
+| Team 4 | [Bokeh](https://github.com/bokeh/bokeh) | Interactive web plotting for python. | t5a4r2u4z1k1f6y2@seng480.slack.com |
+| Git R Dun | [JSettlers](https://github.com/jdmonin/JSettlers2) | JSettlers is a Java based version of the popular board game. | colinwerner at uvic dot ca |
 | Slammin' League | [Terraform](https://github.com/hashicorp/terraform) | Terraform is a service that allows you to run templated scripts to provision infrastructure products and services (Google Cloud, AWS, Cloudant etc). | trevor@trevorrae.ca
 
 
-<br></br>
+<br>
 
 **Note: this wiki is world-readable. Your email will be visible.**
