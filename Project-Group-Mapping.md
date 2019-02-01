@@ -11,6 +11,7 @@
 | Team 10 |[Mailpile](https://github.com/mailpile/Mailpile) | Mailpile is a modern, fast web-mail client with user-friendly encryption and privacy features.  | dkumar@uvic.ca |
 | Team 8 | [IPython](https://github.com/ipython/ipython) | Interactive Python | csc_578a@apkc.net |
 | Team 1 | [spyder](https://github.com/spyder-ide/spyder) | Spyder is a powerful scientific environment written in Python, for Python, and designed by and for scientists, engineers, and data analysts. | armanyousefzade95@gmail.com |
+| Team 9 | [Quake-3-Arena](https://github.com/id-Software/Quake-III-Arena) | Quake-3-Arena is a first person shooter released in 1999 by *id Software*. The game was first released for PC and then to console platforms. In 2005 Quake-3-Arena was released as open source software available for download. | dsampare04@gmail.com |
 <br>
 
 **Note: this wiki is world-readable. Your email will be visible.**
