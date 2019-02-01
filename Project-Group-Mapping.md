@@ -10,7 +10,7 @@
 | Team 13 |[Ray](https://github.com/ray-project/ray) | Ray is a flexible, high-performance distributed execution framework. | s6770946654@gmail.com |
 | Team 10 |[Mailpile](https://github.com/mailpile/Mailpile) | Mailpile is a modern, fast web-mail client with user-friendly encryption and privacy features.  | dkumar@uvic.ca |
 | Team 8 | [IPython](https://github.com/ipython/ipython) | Interactive Python | csc_578a@apkc.net |
-
+| Team 1 | [spyder](https://github.com/spyder-ide/spyder) | Spyder is a powerful scientific environment written in Python, for Python, and designed by and for scientists, engineers, and data analysts. | armanyousefzade95@gmail.com |
 <br>
 
 **Note: this wiki is world-readable. Your email will be visible.**
