@@ -7,6 +7,7 @@
 | Team 4 | [Bokeh](https://github.com/bokeh/bokeh) | Interactive web plotting for python. | t5a4r2u4z1k1f6y2@seng480.slack.com |
 | Git R Dun | [JSettlers](https://github.com/jdmonin/JSettlers2) | JSettlers is a Java based version of the popular board game. | colinwerner at uvic dot ca |
 | Slammin' League | [Terraform](https://github.com/hashicorp/terraform) | Terraform is a service that allows you to run templated scripts to provision infrastructure products and services (Google Cloud, AWS, Cloudant etc). | trevor@trevorrae.ca
+| Team 13 |[Ray](https://github.com/ray-project/ray) | Ray is a flexible, high-performance distributed execution framework. | s6770946654@gmail.com |
 
 
 <br>
