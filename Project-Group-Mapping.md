@@ -14,6 +14,7 @@
 | Team 9 | [Quake-3-Arena](https://github.com/id-Software/Quake-III-Arena) | Quake-3-Arena is a first person shooter released in 1999 by *id Software*. The game was first released for PC and then to console platforms. In 2005 Quake-3-Arena was released as open source software available for download. | dsampare04@gmail.com |
 | Team 11 | [Home Assistant](https://github.com/home-assistant/home-assistant) | Home Assistant is an open source home automation software for a Raspberry Pi or local server. | b8l4b1i2q5s7q2c0@seng480.slack.com |
 | Team 7 - HotShots | [TeamMate](https://github.com/TEAMMATES/teammates) | TEAMMATES is a peer feedback/evaluation tool for student teams. | team7.seng480@gmail.com |
+| Team 6 | [Pillow](https://github.com/python-pillow/Pillow) | Pillow is a Python Imaging Library that adds the **image processing** capabilities to the Python Interpreter. | teamsix485a@gmail.com |
 <br>
 
 **Note: this wiki is world-readable. Your email will be visible.**
