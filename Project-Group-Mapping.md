@@ -13,7 +13,7 @@
 | Team 1 | [spyder](https://github.com/spyder-ide/spyder) | Spyder is a powerful scientific environment written in Python, for Python, and designed by and for scientists, engineers, and data analysts. | armanyousefzade95@gmail.com |
 | Team 9 | [Quake-3-Arena](https://github.com/id-Software/Quake-III-Arena) | Quake-3-Arena is a first person shooter released in 1999 by *id Software*. The game was first released for PC and then to console platforms. In 2005 Quake-3-Arena was released as open source software available for download. | dsampare04@gmail.com |
 | Team 11 | [Home Assistant](https://github.com/home-assistant/home-assistant) | Home Assistant is an open source home automation software for a Raspberry Pi or local server. | b8l4b1i2q5s7q2c0@seng480.slack.com |
-| Team 7 | [TeamMate](https://github.com/TEAMMATES/teammates) | Teammates aims to provide a powerful peer feedback and peer evaluations mechanism with a very high degree of flexibility. | |
+| Team 7 - HotShots | [TeamMate](https://github.com/TEAMMATES/teammates) | Teammates aims to provide a powerful peer feedback and peer evaluations mechanism with a very high degree of flexibility. | team7.seng480@gmail.com |
 <br>
 
 **Note: this wiki is world-readable. Your email will be visible.**
