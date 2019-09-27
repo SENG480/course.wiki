@@ -4,7 +4,7 @@
 
 | Team | Project | Brief Summary | 
 | :--: | ------- | ------------- |
-| Team 1 | https://github.com/runelite/runelite | RuneLite is a free, open-source and super fast client for Old School RuneScape | 
+| Team 1 | https://github.com/runelite/runelite | RuneLite is a free, open-source and super fast client for Old School RuneScape. | 
 | Team 2 | https://github.com/metabrainz/picard |  Picard is a Python application that is used as the official MusicBrainz Database tagger. |
 | Team 3 | https://github.com/microsoft/terminal | The new Windows Terminal https://youtu.be/8gw0rXPMMPE |
 | Team 4 | https://github.com/zulip | Zulip is an open source chat app designed to compete with Slack. |
