@@ -5,6 +5,7 @@
 | Team | Project | Brief Summary | 
 | :--: | ------- | ------------- |
 | Team X | Link |  | 
+| Team 8 | https://github.com/obsproject/obs-studio | OBS is a free and open source screencasting software for video recording and live streaming. |
 
 <br>
 
